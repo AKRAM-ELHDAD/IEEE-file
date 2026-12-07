@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Request a medical appointment by providing your contact details and scheduling preferences." />
+    <title>Appointment Request</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="tasks" id="top">task 1</h1>
+    <h2 id="headline">doctor appointment request form</h2>
+    <div class="task1">
+      <form action="" class="form-grid">
+        <div class="form-field full-width">
+          <label for="fname">first name</label>
+        </div>
+        <div class="form-field">
+          <input type="text" id="fname" name="fname" placeholder="First Name" required />
+        </div>
+        <div class="form-field">
+          <input type="text" id="lname" name="lname" placeholder="Last Name" required />
+        </div>
+        <div class="form-field">
+          <label for="CN">contact number</label>
+          <input
+            type="tel"
+            id="CN"
+            name="CN"
+            placeholder="enter a valid phone number"
+            title="Enter a valid 11-digit Egyptian mobile number starting with 010, 011, 012, or 015"
+            pattern="01[0125][0-9]{8}"
+            required
+          />
+        </div>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="enter a valid email address" required />
+        </div>
+        <div class="form-field full-width">
+          <label for="address">address</label>
+          <input type="text" id="address" name="address" placeholder="enter your street address" required />
+        </div>
+        <div class="form-field full-width">
+          <label for="date">what date and time worksbest for you</label>
+        </div>
+        <div class="form-field">
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="form-field">
+          <input type="time" id="time" name="time" required />
+        </div>
+        <div class="form-field full-width">
+          <label for="procedure">what procedure and doctor type do you need an appointment for?</label>
+        </div>
+        <div class="form-field">
+          <select id="procedure" name="procedure" required>
+            <option value="" disabled selected>select a procedure</option>
+            <option value="eg">General Consultation</option>
+            <option value="sa">Follow-Up Visit</option>
+            <option value="ae">Lab Tests</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <select id="doc" name="doc" required>
+            <option value="" disabled selected>select doctor type</option>
+            <option value="eg">General Physician</option>
+            <option value="sa">Dermatologist</option>
+            <option value="ae">Cardiologist</option>
+          </select>
+        </div>
+        <input value="Submit" type="submit" />
+      </form>
+    </div>
+    <hr>
+    <h1 class="tasks">counter task</h1>
+    <div class="task2">
+      <div class="cards">
+        <div class="card card-1">
+          <p class="redcard">10</p>
+        </div>
+        <div class="card card-2">
+          <p class="pcard">100</p>
+        </div>
+        <div class="card card-3">
+          <p class="tcard">1000</p>
+        </div>
+        <div class="card card-4">
+          <p class="ocard">5000</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-divider">
+      <hr />
+      <a class="back-to-top" href="#top">Back to top</a>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
